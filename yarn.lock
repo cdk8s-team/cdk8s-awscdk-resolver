@@ -20,10 +20,10 @@
     jsonschema "~1.4.1"
     semver "^7.7.1"
 
-"@aws-sdk/client-cloudformation@^3.1186.0":
-  version "3.1186.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-cloudformation/-/client-cloudformation-3.1186.0.tgz#99f19f923a7715200819d25dc7c2e7588db87b1c"
-  integrity sha512-GNZ83BCo4+cv8T9WtB9XigjCn75BRfGebkx9eRu89coCeM+2l/RQ9184YQRQumBfbpGyemTI6K2v3gMwB4meqQ==
+"@aws-sdk/client-cloudformation@^3.1187.0":
+  version "3.1187.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-cloudformation/-/client-cloudformation-3.1187.0.tgz#7ff3506cad02c49f456f32c71db1522172e5178f"
+  integrity sha512-rbsFWjWHttRc7ISWF6NnlRI6iQ7ujKzJpyPIP2+BpDaiNQ9Gc5l03hfgeElkMHhT9XcWWYNxhR4su5OXsytQEw==
   dependencies:
     "@aws-sdk/core" "^3.981.3"
     "@aws-sdk/credential-provider-node" "^3.972.101"
