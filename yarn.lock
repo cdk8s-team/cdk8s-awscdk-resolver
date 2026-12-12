@@ -990,9 +990,9 @@
     "@sinonjs/commons" "^1.7.0"
 
 "@smithy/core@^3.39.0", "@smithy/core@^3.42.0":
-  version "3.42.0"
-  resolved "https://registry.yarnpkg.com/@smithy/core/-/core-3.42.0.tgz#eaf0d78f9cbdffad0fbbb8685f20866fb42f8641"
-  integrity sha512-qyh3zXvxCWOLWa6cyQEsyEDDIwUoBExz6cp5Aj2LOwbO3mgrFB8POL0wggbCXRrUt7gRDkgmVH3w2TP/UBiuFA==
+  version "3.42.1"
+  resolved "https://registry.yarnpkg.com/@smithy/core/-/core-3.42.1.tgz#4e72c8b1e873f970ae2033f291ee9d75321352f6"
+  integrity sha512-j+w0qglaXu1XIrNyhKS/rPr4nMghZ0/xmiVMJnNiWMvAV8JYSLaht8xGMUPMM6FMjfb952H8kuGBvfhwm/t4FQ==
   dependencies:
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
