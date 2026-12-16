@@ -20,10 +20,10 @@
     jsonschema "~1.4.1"
     semver "^7.7.1"
 
-"@aws-sdk/client-cloudformation@^3.1190.0":
-  version "3.1190.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-cloudformation/-/client-cloudformation-3.1190.0.tgz#22148512aaab19308e729bff35defb54c5808262"
-  integrity sha512-WYr12sXLZvwGtysb66GV86Pu113mTYGEBgEL8SDRdT8PLW/yVeknBYblWxO7W6oU+AljL+qPy3p+AQ2rqST0sQ==
+"@aws-sdk/client-cloudformation@^3.1191.0":
+  version "3.1191.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-cloudformation/-/client-cloudformation-3.1191.0.tgz#e00816780d472fc91342593fd4bc09f5368179bf"
+  integrity sha512-YSwDEPKtFuUXRfon+T0ge/V7xddswcn9nXiGSRHV5YpsCBiRdlCC/nBCREZILxKbsY/8IPnPJucsN+O7eiZJYQ==
   dependencies:
     "@aws-sdk/core" "^3.982.0"
     "@aws-sdk/credential-provider-node" "^3.973.0"
@@ -991,9 +991,9 @@
     "@sinonjs/commons" "^1.7.0"
 
 "@smithy/core@^3.39.0", "@smithy/core@^3.42.0":
-  version "3.43.0"
-  resolved "https://registry.yarnpkg.com/@smithy/core/-/core-3.43.0.tgz#702c5b574a4eb08dea110ab50a1bc72d28337eec"
-  integrity sha512-J6IP+h0UeQw5N1Owpm0dONIrJYpEJA0MbWGrjOdx7V16U+x7z5iFKLDlqZurKFf6g7eOxl6kyPN7LmvDSbsjZA==
+  version "3.43.1"
+  resolved "https://registry.yarnpkg.com/@smithy/core/-/core-3.43.1.tgz#af482169b40aeb385c84296851a9c6754183bc0a"
+  integrity sha512-+nMffLRXiUz+LBS4GpzNJs77RsxPdrLIy7YP02+egIDg7Xjqxi8DcVmkeINg58Ew0yvD5VFdLuX3vx0R6IE8UA==
   dependencies:
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
