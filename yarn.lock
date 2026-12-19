@@ -20,10 +20,10 @@
     jsonschema "~1.4.1"
     semver "^7.7.1"
 
-"@aws-sdk/client-cloudformation@^3.1193.0":
-  version "3.1193.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-cloudformation/-/client-cloudformation-3.1193.0.tgz#287c796226435b65f5191a4639b5b0ffbcf9efe0"
-  integrity sha512-mM6vsXtJpqvh04l3yvJyX3Fci4j3T5cCIhw2lWvX3ukM/d+yN1G1PUkm+i6LVUgsJJ6mlAMDNC56U81pjZmpuA==
+"@aws-sdk/client-cloudformation@^3.1194.0":
+  version "3.1194.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-cloudformation/-/client-cloudformation-3.1194.0.tgz#50f561738b3642fc0432b075998020b0d48d244e"
+  integrity sha512-flXZeJ04fn8tFbb4Yc+NtabGelIPCM5HD16+bmrKJtXyllXXFUanWm3iwtjx7egxTJzaJfQCgM20gEfjO0117A==
   dependencies:
     "@aws-sdk/core" "^3.982.2"
     "@aws-sdk/credential-provider-node" "^3.973.2"
@@ -182,9 +182,9 @@
     tslib "^2.6.2"
 
 "@aws-sdk/token-providers@^3.1193.0":
-  version "3.1193.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/token-providers/-/token-providers-3.1193.0.tgz#28d8d74097ed3b4f7dd894955791bd9402b1b05f"
-  integrity sha512-xjuJcr0OiV1GXtFFLB595VEYqtyFGwU/oSfJVXyKYYGRZd3rpnw+yj5NOl6JdfJFq0eOvPu3TdDnzC75Qn3L8w==
+  version "3.1194.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/token-providers/-/token-providers-3.1194.0.tgz#de59a1487f1bbba696a0816f6e4c00db473ccf43"
+  integrity sha512-Ic9ioN5UamzY7EfT8tK5RnVfKYFDcYcE0ttMZ6Y9CqYOKZGA+993d+8J34tVEEfqK2Ag7uFpkfTnlYp8UnsGmQ==
   dependencies:
     "@aws-sdk/core" "^3.982.2"
     "@aws-sdk/nested-clients" "^3.998.10"
@@ -1017,9 +1017,9 @@
     "@sinonjs/commons" "^1.7.0"
 
 "@smithy/core@^3.39.0", "@smithy/core@^3.42.0", "@smithy/core@^3.43.2":
-  version "3.43.2"
-  resolved "https://registry.yarnpkg.com/@smithy/core/-/core-3.43.2.tgz#2c082e4cd9da21a5f23a34ef2c41848e5f62f5e8"
-  integrity sha512-8BxdzKkMzm8IoR9eraNjVh/jBM6HN+hPR/GU5vDcn9CE+FdO3AMuyH5VRcpLF1RmYfVoCe2DAX52oGJybex6yA==
+  version "3.43.3"
+  resolved "https://registry.yarnpkg.com/@smithy/core/-/core-3.43.3.tgz#6acf6878578e8998cf6f3e88a9d06d3114274e5b"
+  integrity sha512-rCI4izVySauHo8TDsINIL/iaNoobsAG3jDJC+7+vDv7z1m5RCDaVR7kD5LbACVAG6f2Q62O6D5YOPYQsIUputw==
   dependencies:
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
